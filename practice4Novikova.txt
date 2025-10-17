@@ -1,0 +1,101 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int number;
+    setlocale(0, "");
+
+    cout << "Введите число: ";
+    cin >> number;
+
+    int answer;
+
+    cout << number << "*1" << endl;
+    cout << "Введите ответ: " << endl;
+    cin >> answer;
+    if (answer != number * 1) {
+        cout << "Ошибка, пример решен неверно!" << endl;
+        return 0;
+    }
+    cout << " Пример решен правильно!" << endl;
+
+    cout << number << "*2" << endl;
+    cout << "Введите ответ: " << endl;
+    cin >> answer;
+    if (answer != number * 2) {
+        cout << "Ошибка, пример решен неверно!" << endl;
+        return 0;
+    }
+    cout << " Пример решен правильно!" << endl;
+
+    cout << number << "*3" << endl;
+    cout << "Введите ответ: " << endl;
+    cin >> answer;
+    if (answer != number * 3) {
+        cout << "Ошибка, пример решен неверно!" << endl;
+        return 0;
+    }
+    cout << " Пример решен правильно!" << endl;
+
+    cout << number << "*4" << endl;
+    cout << "Введите ответ: " << endl;
+    cin >> answer;
+    if (answer != number * 4) {
+        cout << "Ошибка, пример решен неверно!" << endl;
+        return 0;
+    }
+    cout << " Пример решен правильно!" << endl;
+
+    cout << number << "*5" << endl;
+    cout << "Введите ответ: " << endl;
+    cin >> answer;
+    if (answer != number * 5) {
+        cout << "Ошибка, пример решен неверно!" << endl;
+        return 0;
+    }
+    cout << " Пример решен правильно!" << endl;
+
+    cout << number << "*6" << endl;
+    cout << "Введите ответ: " << endl;
+    cin >> answer;
+    if (answer != number * 6) {
+        cout << "Ошибка, пример решен неверно!" << endl;
+        return 0;
+    }
+    cout << " Пример решен правильно!" << endl;
+
+
+    cout << number << "*7" << endl;
+    cout << "Введите ответ: " << endl;
+    cin >> answer;
+    if (answer != number * 7) {
+        cout << "Ошибка, пример решен неверно!" << endl;
+        return 0;
+    }
+    cout << " Пример решен правильно!" << endl;
+
+
+    cout << number << "*8" << endl;
+    cout << "Введите ответ: " << endl;
+    cin >> answer;
+    if (answer != number * 8) {
+        cout << "Ошибка, пример решен неверно!" << endl;
+        return 0;
+    }
+    cout << " Пример решен правильно!" << endl;
+
+
+    cout << number << "*9" << endl;
+    cout << "Введите ответ: " << endl;
+    cin >> answer;
+    if (answer != number * 9) {
+        cout << "Ошибка, пример решен неверно!" << endl;
+        return 0;
+    }
+    cout << " Пример решен правильно!" << endl;
+
+    cout << "Примеры решены, поздравляем!" << endl;
+
+    return 0;
+
+}
